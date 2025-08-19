@@ -1,5 +1,5 @@
 import React from 'react';
-import { abilities } from '../Constants';
+import { abilities } from '../constants';
 
 const FeatureCards = () => {
   return (
